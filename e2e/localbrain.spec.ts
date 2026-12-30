@@ -362,7 +362,7 @@ test.describe("LocalBrain landing page", () => {
     // Install tabs
     await page.locator('#install-switcher button:has-text("nix")').click();
     await expect(page.locator("#install-text")).toContainText(
-      "nix profile install github:eeschimosu/localbrain",
+      "nix profile install github:eschimos/localbrain",
     );
 
     // Sync & 7-harness generator (Windsurf + HTTP + thin + read-only + XSS safety)

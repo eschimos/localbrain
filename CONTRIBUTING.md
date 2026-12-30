@@ -12,7 +12,7 @@ Thanks for your interest in contributing to LocalBrain! Plain Markdown in git, f
 ## Local Setup
 
 ```bash
-git clone https://github.com/eeschimosu/localbrain.git
+git clone https://github.com/eschimos/localbrain.git
 cd localbrain
 pnpm install
 ```

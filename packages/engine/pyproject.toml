@@ -40,10 +40,10 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://localbrain.iglustar.io"
-Repository = "https://github.com/eeschimosu/localbrain"
-Documentation = "https://github.com/eeschimosu/localbrain/tree/main/docs"
-Issues = "https://github.com/eeschimosu/localbrain/issues"
-Security = "https://github.com/eeschimosu/localbrain/blob/main/SECURITY.md"
+Repository = "https://github.com/eschimos/localbrain"
+Documentation = "https://github.com/eschimos/localbrain/tree/main/docs"
+Issues = "https://github.com/eschimos/localbrain/issues"
+Security = "https://github.com/eschimos/localbrain/blob/main/SECURITY.md"
 
 [project.optional-dependencies]
 embeddings = [

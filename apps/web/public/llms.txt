@@ -4,7 +4,7 @@
 
 ## Quick Start (Local CLI)
 
-- Install and initialize a local vault: `uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain` (or `nix profile install github:eeschimosu/localbrain && localbrain init ~/brain`)
+- Install and initialize a local vault: `uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain` (or `nix profile install github:eschimos/localbrain && localbrain init ~/brain`)
 - Hybrid search (supersession-aware): `localbrain --root ~/brain search "hosted vector database"`
 - Time-travel supersession query: `localbrain --root ~/brain search "hosted vector database" --as-of 2026-09-01`
 - Connect supported coding harnesses: `localbrain --root ~/brain connect --harness all --apply`
@@ -41,4 +41,4 @@ When visited in a WebMCP-enabled browser (`navigator.modelContext.registerTool`)
 
 - License: MIT Open Core (`$0` forever for CLI, SQLite FTS5 + ONNX engine, git sync, MCP server, and local Hono + React Explorer).
 - Privacy: Zero private data on this demo endpoint; local vaults never upload notes to third-party SaaS and scan every write with `gitleaks` + built-in token rules.
-- Repository: https://github.com/eeschimosu/localbrain
+- Repository: https://github.com/eschimos/localbrain

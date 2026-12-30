@@ -144,7 +144,7 @@ function buildLlmsTxt(baseUrl: string): string {
 
 ## Quick Start (Local CLI)
 
-- Install and initialize a local vault: \`uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain\` (or \`nix profile install github:eeschimosu/localbrain && localbrain init ~/brain\`)
+- Install and initialize a local vault: \`uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain\` (or \`nix profile install github:eschimos/localbrain && localbrain init ~/brain\`)
 - Hybrid search (supersession-aware): \`localbrain --root ~/brain search "hosted vector database"\`
 - Time-travel supersession query: \`localbrain --root ~/brain search "hosted vector database" --as-of 2026-09-01\`
 - Connect supported coding harnesses: \`localbrain --root ~/brain connect --harness all --apply\`

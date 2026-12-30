@@ -65,13 +65,13 @@ uvx --from /tmp/lb-dist-check/localbrain-0.1.0-py3-none-any.whl localbrain --roo
 
 ---
 
-## 3. GitHub `v0.1.0` Tag & Homebrew Tap Procedure (`eeschimosu/homebrew-tap`)
+## 3. GitHub `v0.1.0` Tag & Homebrew Tap Procedure (`eschimos/homebrew-tap`)
 
-`packaging/homebrew/localbrain.rb` is staged and ready to copy into `eeschimosu/homebrew-tap` (`Formula/localbrain.rb`). It includes `Language::Python::Virtualenv`, installs cleanly from the monorepo subdirectory `buildpath/"packages/engine"`, symlinks both `localbrain` and `localbrain-mcp` into `bin`, and tests `--version`, `init`, `health`, and `mcp --list`.
+`packaging/homebrew/localbrain.rb` is staged and ready to copy into `eschimos/homebrew-tap` (`Formula/localbrain.rb`). It includes `Language::Python::Virtualenv`, installs cleanly from the monorepo subdirectory `buildpath/"packages/engine"`, symlinks both `localbrain` and `localbrain-mcp` into `bin`, and tests `--version`, `init`, `health`, and `mcp --list`.
 
 ### Steps Once Launch Go Is Given
 
-1. **Create and push the annotated `v0.1.0` tag on `eeschimosu/localbrain`:**
+1. **Create and push the annotated `v0.1.0` tag on `eschimos/localbrain`:**
    ```bash
    git tag -a v0.1.0 -m "LocalBrain v0.1.0"
    git push origin v0.1.0
@@ -84,20 +84,20 @@ uvx --from /tmp/lb-dist-check/localbrain-0.1.0-py3-none-any.whl localbrain --roo
    ```
 3. **Compute the exact tarball SHA-256:**
    ```bash
-   curl -fsSL https://github.com/eeschimosu/localbrain/archive/refs/tags/v0.1.0.tar.gz | shasum -a 256
+   curl -fsSL https://github.com/eschimos/localbrain/archive/refs/tags/v0.1.0.tar.gz | shasum -a 256
    ```
-4. **Update `packaging/homebrew/localbrain.rb` and copy to `eeschimosu/homebrew-tap`:**
+4. **Update `packaging/homebrew/localbrain.rb` and copy to `eschimos/homebrew-tap`:**
    - Replace `REPLACE_WITH_RELEASE_TARBALL_SHA256` with the SHA-256 from Step 3.
-   - Copy into `eeschimosu/homebrew-tap/Formula/localbrain.rb`.
+   - Copy into `eschimos/homebrew-tap/Formula/localbrain.rb`.
    - Verify on macOS/Linuxbrew:
      ```bash
-     brew audit --strict eeschimosu/tap/localbrain
-     brew install --build-from-source eeschimosu/tap/localbrain
-     brew test eeschimosu/tap/localbrain
+     brew audit --strict eschimos/tap/localbrain
+     brew install --build-from-source eschimos/tap/localbrain
+     brew test eschimos/tap/localbrain
      ```
 5. **End-user install command once live:**
    ```bash
-   brew tap eeschimosu/tap
+   brew tap eschimos/tap
    brew install localbrain
    ```
 
