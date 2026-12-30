@@ -28,10 +28,10 @@ Zero external Python dependencies required (Python 3.12+ standard library only).
 
 ```bash
 # Option A: uv tool (installs `localbrain` and `localbrain-mcp` onto PATH)
-uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain
+uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain
 
 # Option B: pip / editable install from clone
-git clone https://github.com/eeschimosu/localbrain
+git clone https://github.com/eschimos/localbrain
 cd localbrain
 pip install ./packages/engine
 # Optional local ONNX embeddings (bge-small-en-v1.5):
@@ -39,7 +39,7 @@ pip install ./packages/engine
 localbrain init ~/brain
 
 # Option C: Nix profile
-nix profile install github:eeschimosu/localbrain && localbrain init ~/brain
+nix profile install github:eschimos/localbrain && localbrain init ~/brain
 ```
 
 ### 2. Search, time-travel, and verify health

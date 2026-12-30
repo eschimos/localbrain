@@ -31,17 +31,17 @@ const defaultHarness = buildHarness({
 const INSTALL = [
   {
     name: "uv",
-    cmd: 'uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain',
+    cmd: 'uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain',
     note: "",
   },
   {
     name: "nix",
-    cmd: "nix profile install github:eeschimosu/localbrain && localbrain init ~/brain",
+    cmd: "nix profile install github:eschimos/localbrain && localbrain init ~/brain",
     note: "",
   },
   {
     name: "npx",
-    cmd: "git clone https://github.com/eeschimosu/localbrain && cd localbrain && npx ./packages/cli init ~/brain",
+    cmd: "git clone https://github.com/eschimos/localbrain && cd localbrain && npx ./packages/cli init ~/brain",
     note: "",
   },
 ] as const;
@@ -91,7 +91,7 @@ const jsonLd = {
       operatingSystem: "macOS, Linux",
       softwareVersion: ENGINE_SNAPSHOT_DATA.engine_version,
       url: canonicalUrl,
-      downloadUrl: "https://github.com/eeschimosu/localbrain",
+      downloadUrl: "https://github.com/eschimos/localbrain",
       license: "https://opensource.org/licenses/MIT",
       description:
         "Plain Markdown in your git repo, recalled by Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf and T3 Code in 23 ms across 1,000 notes. SQLite FTS5 + ONNX hybrid search, supersession ranking, gitleaks pre-push guard, and MCP server.",
@@ -155,7 +155,7 @@ const jsonLd = {
         <a href="#harnesses" data-scroll-link>Connect</a>
         <a href="#benchmarks" data-scroll-link>Benchmarks</a>
         <a href="#pro" data-scroll-link>Pro</a>
-        <a href="https://github.com/eeschimosu/localbrain" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/eschimos/localbrain" target="_blank" rel="noreferrer">GitHub</a>
       </nav>
       <div class="header-actions">
         <ThemeToggle />
@@ -176,7 +176,7 @@ const jsonLd = {
         <a href="#harnesses" data-scroll-link>Connect</a>
         <a href="#benchmarks" data-scroll-link>Benchmarks</a>
         <a href="#pro" data-scroll-link>Pro</a>
-        <a href="https://github.com/eeschimosu/localbrain" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/eschimos/localbrain" target="_blank" rel="noreferrer">GitHub</a>
       </div>
     </nav>
   </header>
@@ -731,7 +731,7 @@ const jsonLd = {
           Run it yourself with <code>pnpm bench</code>, or read{" "}
           <a
             class="text-link"
-            href="https://github.com/eeschimosu/localbrain/blob/main/benchmarks/run_bench.py"
+            href="https://github.com/eschimos/localbrain/blob/main/benchmarks/run_bench.py"
             target="_blank"
             rel="noreferrer">benchmarks/run_bench.py</a
           >.
@@ -766,7 +766,7 @@ const jsonLd = {
     <div class="container footer-row">
       <span>LocalBrain. MIT open core. Plain Markdown in git.</span>
       <div class="footer-links">
-        <a href="https://github.com/eeschimosu/localbrain" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://github.com/eschimos/localbrain" target="_blank" rel="noreferrer">GitHub</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
         <a href="/llms.txt">llms.txt</a>
@@ -885,7 +885,7 @@ const jsonLd = {
 
     const currentInstallCmd = () =>
       installText?.textContent?.trim() ??
-      'uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain';
+      'uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain';
     copyBtn?.addEventListener("click", () => void copyText(copyBtn, currentInstallCmd(), "Copy", installText));
     headerCopyBtn?.addEventListener(
       "click",

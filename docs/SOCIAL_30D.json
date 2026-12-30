@@ -1,7 +1,7 @@
 {
   "project": "LocalBrain",
   "canonical_url": "https://localbrain.iglustar.io",
-  "repo": "https://github.com/eeschimosu/localbrain",
+  "repo": "https://github.com/eschimos/localbrain",
   "posts_30d": [
     {
       "day": 1,
@@ -45,7 +45,7 @@
       "theme": "merge=union resurrection bug",
       "hook": "git's merge=union can bring deleted lines back.",
       "body": "Delete a line on your laptop. Add one beside it on your desktop. Merge, and union keeps both sides, including the line you removed.\n\nmerge=lines checks the common ancestor first, so it stays gone.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Three terminal panes: base, merge=union, merge=lines. The line old-rule is red in the union pane and missing from the last one."
     },
     {
@@ -63,7 +63,7 @@
       "theme": "gitleaks:allow anti-bypass",
       "hook": "One comment tells gitleaks to skip a line: gitleaks:allow.",
       "body": "If an agent can write to your notes, it can write that comment too.\n\nLocalBrain treats the marker as a finding. The note is refused, even when nothing else on the line looks like a secret.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Terminal: localbrain propose fails with gitleaks-allow-bypass@L12. Then echo $? prints 3."
     },
     {
@@ -90,7 +90,7 @@
       "theme": "math.sumprod",
       "hook": "Python 3.12 added math.sumprod. It's the whole vector engine in LocalBrain's default setup.",
       "body": "256-dim vectors, a plain loop over every note, no NumPy.\n\nHybrid search over 1,000 synthetic notes: 23.03 ms p50, 33.09 ms p95.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Code still of dot_similarity in embeddings.py, with the math.sumprod line highlighted."
     },
     {
@@ -108,7 +108,7 @@
       "theme": "Symlink confinement",
       "hook": "Checking a path for \"..\" isn't enough to keep an agent inside a folder.",
       "body": "A symlink named wiki/leak.md can point anywhere on disk.\n\nLocalBrain resolves the link first, then checks that the real file is inside the vault. If not, the read is refused.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Terminal: ln -s /etc/hostname wiki/leak.md, then localbrain get wiki/leak.md prints \"symlink escape blocked\"."
     },
     {
@@ -135,7 +135,7 @@
       "theme": "Conflict sidecars",
       "hook": "Merge markers inside a note are a mess for people and worse for agents.",
       "body": "When git can't merge a LocalBrain note, the synced version keeps the filename. Yours is saved beside it as a .conflict file. Both versions survive, without a <<<<<<<.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "File listing with note.md and note.md.conflict-laptop-20260901T101500Z side by side."
     },
     {
@@ -153,7 +153,7 @@
       "theme": "Successor ranking",
       "hook": "Ranking a replaced decision lower isn't enough. The replacement may not match the search at all.",
       "body": "So when an old note matches, LocalBrain follows superseded_by and scores the current note just above it.\n\nChains work too: A → B → C lands on C.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Search result line for ADR-002 with \"bm25+successor\" highlighted."
     },
     {
@@ -180,7 +180,7 @@
       "theme": "Disposable index",
       "hook": "Don't commit your search index to git.",
       "body": "LocalBrain syncs only Markdown. Each machine builds its own SQLite index in ~/.cache/localbrain.\n\nIf the index breaks, delete it and rebuild. 1,000 synthetic notes took 734 ms.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Terminal: delete the cache folder, run localbrain index build, show elapsed_ms in the output."
     },
     {
@@ -189,7 +189,7 @@
       "theme": "Secrets already committed",
       "hook": "Deleting an API key from a file doesn't remove it from your git history.",
       "body": "That's why localbrain sync push scans every file version in the commits it's about to send, as well as your latest changes. A key you committed and then deleted still blocks the push.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Terminal with a dummy key: commit it, delete it, commit again, then sync push reports \"Blocked by pre-push secret guard\"."
     },
     {
@@ -198,7 +198,7 @@
       "theme": "BM25 against hybrid",
       "hook": "Do you need the vector half of hybrid search? Measure it.",
       "body": "On 1,000 synthetic notes, LocalBrain takes:\n\n7.93 ms p50 with BM25 only\n23.03 ms p50 with hashed vectors added\n\nIf your notes use consistent terms, try --no-vectors and compare the results.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Two horizontal bars, 7.93 ms and 23.03 ms, on the same zero-based axis."
     },
     {
@@ -216,7 +216,7 @@
       "theme": "Task leases",
       "hook": "Two agents, one machine, one task list. Who picks up what?",
       "body": "In LocalBrain, an agent can lease a task before starting. The lease expires if the agent disappears.\n\nAcross machines it's only as fresh as your last sync. It isn't a distributed lock.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Two terminals request the same task lease. The first succeeds and the second is refused with the current owner's name."
     },
     {
@@ -234,7 +234,7 @@
       "theme": "Line ranges",
       "hook": "A search result doesn't need to contain the document.",
       "body": "LocalBrain returns the path, line, title and a snippet. The agent then asks for lines 1-40 if it needs them.\n\nTiny notes: saves very little. A 600-line runbook: saves most of the file.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Left: one search hit as JSON. Right: a long file with only lines 1-40 lit."
     },
     {
@@ -252,7 +252,7 @@
       "theme": "Thin scope",
       "hook": "Not every agent needs to see every folder.",
       "body": "localbrain mcp --http --scope thin --readonly\n\nThin scope hides private/, raw/ and ledger/. Read-only mode removes the write tools. The server listens on localhost by default and accepts a bearer token.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "Two tool lists side by side: full scope with nine tools, thin and read-only with seven."
     },
     {
@@ -261,7 +261,7 @@
       "theme": "Test your own recall",
       "hook": "How do you know your notes search still works after you reorganise everything?",
       "body": "Write down a few questions and the note each should find. localbrain eval runs them and reports how often the right note comes first. The sample vault has eight to copy.",
-      "cta": "https://github.com/eeschimosu/localbrain",
+      "cta": "https://github.com/eschimos/localbrain",
       "visual_cue": "eval/recall.json open beside localbrain eval output showing hit_at_1 and p95_ms."
     },
     {
@@ -313,7 +313,7 @@
         }
       ],
       "cta": "Read the merge driver on GitHub",
-      "caption": "merge=union is fine for append-only logs. It's risky for lists you also delete from. Code: https://github.com/eeschimosu/localbrain",
+      "caption": "merge=union is fine for append-only logs. It's risky for lists you also delete from. Code: https://github.com/eschimos/localbrain",
       "hashtags": ["#git", "#programming", "#opensource", "#devtools"]
     },
     {
@@ -383,7 +383,7 @@
         }
       ],
       "cta": "Search your repo for gitleaks:allow",
-      "caption": "Not a gitleaks bug. It's a feature that assumes a person wrote the comment. Code: https://github.com/eeschimosu/localbrain",
+      "caption": "Not a gitleaks bug. It's a feature that assumes a person wrote the comment. Code: https://github.com/eschimos/localbrain",
       "hashtags": ["#appsec", "#git", "#aiagents", "#opensource"]
     },
     {
@@ -424,7 +424,7 @@
         }
       ],
       "cta": "Run the benchmark on your own machine",
-      "caption": "24 warm queries on synthetic notes, SQLite FTS5 plus hashed vectors. Script: https://github.com/eeschimosu/localbrain",
+      "caption": "24 warm queries on synthetic notes, SQLite FTS5 plus hashed vectors. Script: https://github.com/eschimos/localbrain",
       "hashtags": ["#python", "#sqlite", "#search", "#programming"]
     },
     {
@@ -494,7 +494,7 @@
         }
       ],
       "cta": "Test your own file tools with a symlink",
-      "caption": "Checking the path string isn't enough. Resolve it, then compare. Code: https://github.com/eeschimosu/localbrain",
+      "caption": "Checking the path string isn't enough. Resolve it, then compare. Code: https://github.com/eschimos/localbrain",
       "hashtags": ["#appsec", "#mcp", "#python", "#linux"]
     },
     {
@@ -535,7 +535,7 @@
         }
       ],
       "cta": "Copy the commands from the README",
-      "caption": "Also covers Gemini CLI, Antigravity, Windsurf and T3 Code. Commands: https://github.com/eeschimosu/localbrain",
+      "caption": "Also covers Gemini CLI, Antigravity, Windsurf and T3 Code. Commands: https://github.com/eschimos/localbrain",
       "hashtags": ["#claudecode", "#cursor", "#mcp", "#devtools"]
     },
     {
@@ -570,7 +570,7 @@
         }
       ],
       "cta": "Try localbrain propose on the sample vault",
-      "caption": "This doesn't solve prompt injection. It puts a person between an agent's guess and your shared notes. https://github.com/eeschimosu/localbrain",
+      "caption": "This doesn't solve prompt injection. It puts a person between an agent's guess and your shared notes. https://github.com/eschimos/localbrain",
       "hashtags": ["#aiagents", "#appsec", "#mcp", "#opensource"]
     },
     {
@@ -605,7 +605,7 @@
         }
       ],
       "cta": "See how sync works in the README",
-      "caption": "Task lists and MEMORY.md merge line by line. Other notes get a sidecar when git can't merge them. https://github.com/eeschimosu/localbrain",
+      "caption": "Task lists and MEMORY.md merge line by line. Other notes get a sidecar when git can't merge them. https://github.com/eschimos/localbrain",
       "hashtags": ["#git", "#markdown", "#devtools", "#opensource"]
     },
     {

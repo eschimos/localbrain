@@ -14,7 +14,7 @@ export function buildOpenApiSpec(baseUrl: string = BASE_URL): Record<string, unk
         "Explore LocalBrain's supersession-aware hybrid search, wikilink knowledge graph, and JSON-RPC 2.0 Streamable HTTP MCP protocol against a synthetic developer engineering vault (zero private data).",
       license: {
         name: "MIT",
-        url: "https://github.com/eeschimosu/localbrain/blob/main/LICENSE",
+        url: "https://github.com/eschimos/localbrain/blob/main/LICENSE",
       },
     },
     servers: [{ url: origin, description: "Cloudflare Edge (Public Read-Only Demo)" }],

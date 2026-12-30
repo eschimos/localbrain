@@ -14,7 +14,7 @@ LocalBrain is built for developers storing private engineering decisions, operat
 
 Use **GitHub Private Vulnerability Reporting** on this repository's **Security -> Advisories -> Report a vulnerability** page:
 
-- https://github.com/eeschimosu/localbrain/security/advisories/new
+- https://github.com/eschimos/localbrain/security/advisories/new
 
 Include as much of the following as you can:
 

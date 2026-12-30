@@ -13,14 +13,14 @@ All launch copy uses these facts. If one changes, change it here first.
 | Site | `https://localbrain.iglustar.io` |
 | Privacy policy | `https://localbrain.iglustar.io/privacy` |
 | Terms of use | `https://localbrain.iglustar.io/terms` |
-| Repository | `https://github.com/eeschimosu/localbrain` (MIT) |
+| Repository | `https://github.com/eschimos/localbrain` (MIT) |
 | Read-only demo MCP | `POST https://localbrain.iglustar.io/mcp` |
 | Discovery | `/.well-known/mcp.json`, `/openapi.json` (OpenAPI 3.1), `/llms.txt` |
 | Social card | `https://localbrain.iglustar.io/og-card.webp` (1200×630, with a PNG copy at `/og-card.png`). Rebuild with `node scripts/render-og-card.mjs` |
 | Demo video | `https://localbrain.iglustar.io/samples/demo.mp4` (15 s, 1920×1080, with sound). Rebuild with `node scripts/render-launch-media.mjs` |
 | Runtime | Python 3.12+, no required dependencies, macOS and Linux |
-| Install (uv) | `uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine" && localbrain init ~/brain` |
-| Install (Nix) | `nix profile install github:eeschimosu/localbrain && localbrain init ~/brain` |
+| Install (uv) | `uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain` |
+| Install (Nix) | `nix profile install github:eschimos/localbrain && localbrain init ~/brain` |
 
 ### Benchmarks
 
@@ -119,7 +119,7 @@ The site has a playground with no signup, plus a read-only MCP endpoint you can 
 - **Name:** LocalBrain
 - **Tagline:** `One git-synced Markdown memory for all your coding agents`
 - **Topics:** Developer Tools, Open Source, Artificial Intelligence, GitHub
-- **Links:** `https://localbrain.iglustar.io`, `https://github.com/eeschimosu/localbrain`
+- **Links:** `https://localbrain.iglustar.io`, `https://github.com/eschimos/localbrain`
 - **Pricing:** Free, MIT
 
 **Description:**
@@ -180,12 +180,12 @@ Claude can also suggest notes with `propose`. They go to `inbox/`, which isn't s
 
 Setup:
 
-    uv tool install "git+https://github.com/eeschimosu/localbrain#subdirectory=packages/engine"
+    uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine"
     localbrain init ~/brain
     localbrain --root ~/brain connect --harness claude          # preview
     localbrain --root ~/brain connect --harness claude --apply  # write ~/.claude.json, with a .bak
 
-Repo: https://github.com/eeschimosu/localbrain
+Repo: https://github.com/eschimos/localbrain
 Demo: https://localbrain.iglustar.io
 
 How do you split things between CLAUDE.md and longer-lived notes?
@@ -221,7 +221,7 @@ Author here. LocalBrain is a local MCP memory server for coding agents. This pos
 
 You can swap in `bge-small-en-v1.5` through ONNX Runtime if you supply the model files. It can stay loaded behind a Unix socket. I haven't published numbers for that path.
 
-Code and benchmark: https://github.com/eeschimosu/localbrain
+Code and benchmark: https://github.com/eschimos/localbrain
 
 If you've compared hashed features with a small embedding model on short technical notes, how big was the recall gap?
 ```
@@ -246,7 +246,7 @@ The same command covers Claude Code, Codex, Gemini CLI, Antigravity, Windsurf an
 
 It runs on macOS and Linux with Python 3.12+. Search is local.
 
-Repo: https://github.com/eeschimosu/localbrain
+Repo: https://github.com/eschimos/localbrain
 Browser demo: https://localbrain.iglustar.io
 
 What do you keep in Cursor rules, and what do you keep somewhere else?
@@ -337,7 +337,7 @@ MIT licensed, macOS and Linux, Python 3.12+.
 Works with Claude Code, Cursor, Codex, Gemini, Antigravity, Windsurf and T3 Code.
 
 Try it in the browser: https://localbrain.iglustar.io
-Code: https://github.com/eeschimosu/localbrain
+Code: https://github.com/eschimos/localbrain
 ```
 
 *Visual: site playground in light mode with ADR-002 selected.*
@@ -357,7 +357,7 @@ Full commands are in [`RELEASE_PACK.md`](RELEASE_PACK.md). As of 24 December 202
 
 - [ ] Confirm that the name `localbrain` is still free.
 - [ ] Set up PyPI Trusted Publishing for the repository, or use a project-scoped token.
-- [ ] Add `<!-- mcp-name: io.github.eeschimosu/localbrain -->` to `packages/engine/README.md`. The official MCP Registry checks for it, and it must be in the uploaded release.
+- [ ] Add `<!-- mcp-name: io.github.eschimos/localbrain -->` to `packages/engine/README.md`. The official MCP Registry checks for it, and it must be in the uploaded release.
 - [ ] Build from a clean `main`, then run `uvx twine check dist/*`.
 - [ ] Upload to TestPyPI and install from there.
 - [ ] Upload to PyPI, then run `uvx localbrain --version` on a clean machine.
@@ -373,9 +373,9 @@ Full commands are in [`RELEASE_PACK.md`](RELEASE_PACK.md). As of 24 December 202
 
 - [ ] Compute the SHA-256 of the `v0.1.0` source tarball.
 - [ ] Replace `REPLACE_WITH_RELEASE_TARBALL_SHA256` in `packaging/homebrew/localbrain.rb`.
-- [ ] Copy it to `Formula/localbrain.rb` in `eeschimosu/homebrew-tap`.
-- [ ] Run `brew audit --strict`, `brew install --build-from-source` and `brew test` on `eeschimosu/tap/localbrain`.
-- [ ] Publish `brew install eeschimosu/tap/localbrain` in the README only after all three pass.
+- [ ] Copy it to `Formula/localbrain.rb` in `eschimos/homebrew-tap`.
+- [ ] Run `brew audit --strict`, `brew install --build-from-source` and `brew test` on `eschimos/tap/localbrain`.
+- [ ] Publish `brew install eschimos/tap/localbrain` in the README only after all three pass.
 
 ## 8. Domain flip and integrations checklist
 
