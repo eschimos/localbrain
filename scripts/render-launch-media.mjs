@@ -298,7 +298,7 @@ function videoHtml(shots) {
   <div class="scene" id="end"><div class="pan"><img class="photo mirror" src="${photo}"><img class="photo" src="${photo}"></div>
     <div class="copy" style="top:110px"><div class="mark"><img src="${icon}">localbrain</div></div>
     <div class="copy" style="top:380px"><div class="big">Your notes,<br>your machine</div>
-    <div class="mid">Markdown in your own git repo.<br>Searched locally, shared over MCP.</div><div class="url">localbrain.iglustar.io</div></div></div>
+    <div class="mid">Markdown in your own git repo.<br>Searched locally, shared over MCP.</div><div class="url">localbrain.ichimlabs.com</div></div></div>
   <script>
   const T = ${JSON.stringify(T)}, CMD = ${JSON.stringify(SEARCH)}, MORE = ${JSON.stringify(AS_OF)}, CAPS = ${JSON.stringify(captions)};
   const $ = (id) => document.getElementById(id);

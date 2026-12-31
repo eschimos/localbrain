@@ -39,7 +39,7 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://localbrain.iglustar.io"
+Homepage = "https://localbrain.ichimlabs.com"
 Repository = "https://github.com/eschimos/localbrain"
 Documentation = "https://github.com/eschimos/localbrain/tree/main/docs"
 Issues = "https://github.com/eschimos/localbrain/issues"

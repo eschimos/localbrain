@@ -10,14 +10,14 @@ All launch copy uses these facts. If one changes, change it here first.
 
 | Fact | Value |
 |---|---|
-| Site | `https://localbrain.iglustar.io` |
-| Privacy policy | `https://localbrain.iglustar.io/privacy` |
-| Terms of use | `https://localbrain.iglustar.io/terms` |
+| Site | `https://localbrain.ichimlabs.com` |
+| Privacy policy | `https://localbrain.ichimlabs.com/privacy` |
+| Terms of use | `https://localbrain.ichimlabs.com/terms` |
 | Repository | `https://github.com/eschimos/localbrain` (MIT) |
-| Read-only demo MCP | `POST https://localbrain.iglustar.io/mcp` |
+| Read-only demo MCP | `POST https://localbrain.ichimlabs.com/mcp` |
 | Discovery | `/.well-known/mcp.json`, `/openapi.json` (OpenAPI 3.1), `/llms.txt` |
-| Social card | `https://localbrain.iglustar.io/og-card.webp` (1200×630, with a PNG copy at `/og-card.png`). Rebuild with `node scripts/render-og-card.mjs` |
-| Demo video | `https://localbrain.iglustar.io/samples/demo.mp4` (15 s, 1920×1080, with sound). Rebuild with `node scripts/render-launch-media.mjs` |
+| Social card | `https://localbrain.ichimlabs.com/og-card.webp` (1200×630, with a PNG copy at `/og-card.png`). Rebuild with `node scripts/render-og-card.mjs` |
+| Demo video | `https://localbrain.ichimlabs.com/samples/demo.mp4` (15 s, 1920×1080, with sound). Rebuild with `node scripts/render-launch-media.mjs` |
 | Runtime | Python 3.12+, no required dependencies, macOS and Linux |
 | Install (uv) | `uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain` |
 | Install (Nix) | `nix profile install github:eschimos/localbrain && localbrain init ~/brain` |
@@ -80,7 +80,7 @@ Suggested order: Show HN on day 1, X thread on day 2, r/ClaudeAI on day 4, r/Loc
 
 **Title:** `Show HN: LocalBrain – Git-synced Markdown memory for coding agents`
 
-**URL:** `https://localbrain.iglustar.io`
+**URL:** `https://localbrain.ichimlabs.com`
 
 **First comment (source material):**
 
@@ -119,7 +119,7 @@ The site has a playground with no signup, plus a read-only MCP endpoint you can 
 - **Name:** LocalBrain
 - **Tagline:** `One git-synced Markdown memory for all your coding agents`
 - **Topics:** Developer Tools, Open Source, Artificial Intelligence, GitHub
-- **Links:** `https://localbrain.iglustar.io`, `https://github.com/eschimos/localbrain`
+- **Links:** `https://localbrain.ichimlabs.com`, `https://github.com/eschimos/localbrain`
 - **Pricing:** Free, MIT
 
 **Description:**
@@ -186,7 +186,7 @@ Setup:
     localbrain --root ~/brain connect --harness claude --apply  # write ~/.claude.json, with a .bak
 
 Repo: https://github.com/eschimos/localbrain
-Demo: https://localbrain.iglustar.io
+Demo: https://localbrain.ichimlabs.com
 
 How do you split things between CLAUDE.md and longer-lived notes?
 ```
@@ -247,7 +247,7 @@ The same command covers Claude Code, Codex, Gemini CLI, Antigravity, Windsurf an
 It runs on macOS and Linux with Python 3.12+. Search is local.
 
 Repo: https://github.com/eschimos/localbrain
-Browser demo: https://localbrain.iglustar.io
+Browser demo: https://localbrain.ichimlabs.com
 
 What do you keep in Cursor rules, and what do you keep somewhere else?
 ```
@@ -336,7 +336,7 @@ MIT licensed, macOS and Linux, Python 3.12+.
 
 Works with Claude Code, Cursor, Codex, Gemini, Antigravity, Windsurf and T3 Code.
 
-Try it in the browser: https://localbrain.iglustar.io
+Try it in the browser: https://localbrain.ichimlabs.com
 Code: https://github.com/eschimos/localbrain
 ```
 
@@ -379,7 +379,7 @@ Full commands are in [`RELEASE_PACK.md`](RELEASE_PACK.md). As of 24 December 202
 
 ## 8. Domain flip and integrations checklist
 
-Use this to move from `localbrain.iglustar.io` to a dedicated domain. `getlocalbrain.com` is the example below; `localbrain.dev` works the same way. Availability has not been checked, and buying a domain needs the maintainer's approval.
+Use this to move from `localbrain.ichimlabs.com` to a dedicated domain. `getlocalbrain.com` is the example below; `localbrain.dev` works the same way. Availability has not been checked, and buying a domain needs the maintainer's approval.
 
 `SITE_URL` drives most of the switch, but not all of it. A test build with `SITE_URL` set changed the canonical and Open Graph URLs. The old host remained in the privacy page text and in the static `llms.txt`, `robots.txt` and `sitemap.xml`.
 
@@ -394,7 +394,7 @@ Use this to move from `localbrain.iglustar.io` to a dedicated domain. `getlocalb
   ```
 
 - [ ] Change `DEFAULT_SITE_URL` in `apps/web/src/config/site.ts` and the fallback in `apps/web/astro.config.mjs`.
-- [ ] In `apps/web/src/worker/index.ts`, extend the legacy-host redirect to include `localbrain.iglustar.io`. It currently matches only the older alias.
+- [ ] In `apps/web/src/worker/index.ts`, extend the legacy-host redirect to include `localbrain.ichimlabs.com`. It currently matches only the older alias.
 - [x] `/privacy`, `/terms` and their `/*` paths are in `runWorkerFirst` in both config files, so the old host can redirect those pages. Keep them there.
 - [ ] Replace the host in `apps/web/src/pages/privacy.astro`, `terms.astro` and in `llms.txt`, `robots.txt` and `sitemap.xml` under `apps/web/public/`.
 - [ ] Change the URL printed on the social card in `scripts/render-og-card.mjs` and rebuild it.
@@ -405,7 +405,7 @@ Use this to move from `localbrain.iglustar.io` to a dedicated domain. `getlocalb
 ```bash
 export SITE_URL=https://getlocalbrain.com
 pnpm --filter @localbrain/web build
-grep -rl "localbrain.iglustar.io" apps/web/dist   # expect no output
+grep -rl "localbrain.ichimlabs.com" apps/web/dist   # expect no output
 pnpm test && pnpm test:e2e
 pnpm --filter @localbrain/web deploy:dry          # expect env.SITE_URL in the bindings list
 ```

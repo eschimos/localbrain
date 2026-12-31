@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://localbrain.iglustar.io/sitemap.xml
-# LLM & AI agent discovery: https://localbrain.iglustar.io/llms.txt
+Sitemap: https://localbrain.ichimlabs.com/sitemap.xml
+# LLM & AI agent discovery: https://localbrain.ichimlabs.com/llms.txt

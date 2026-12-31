@@ -38,7 +38,7 @@ p { margin-top: 26px; font-size: 28px; line-height: 1.35; color: #5e4c40; }
 <div class="mark"><img src="${dataUri(join(publicDir, "favicon.svg"), "image/svg+xml")}">localbrain</div>
 <h1>One local brain<br>for <span>[[</span><em>every agent</em><span>]]</span></h1>
 <p>Markdown in your own git repo.<br>Searched locally, shared over MCP.</p>
-<div class="url">localbrain.iglustar.io</div>`;
+<div class="url">localbrain.ichimlabs.com</div>`;
 
 const tmp = mkdtempSync(join(tmpdir(), "lb-og-"));
 const shot = join(tmp, "og.png");

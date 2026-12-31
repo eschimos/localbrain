@@ -103,16 +103,16 @@ uvx --from /tmp/lb-dist-check/localbrain-0.1.0-py3-none-any.whl localbrain --roo
 
 ---
 
-## 4. MCP Directory Readiness Checklist (`https://localbrain.iglustar.io`)
+## 4. MCP Directory Readiness Checklist (`https://localbrain.ichimlabs.com`)
 
 | Requirement | Endpoint / File | Expected Status |
 |---|---|---|
-| Privacy Policy (required by Glama / Smithery / PulseMCP) | `https://localbrain.iglustar.io/privacy` | `HTTP 200` (`text/html`, canonical, light/dark) |
-| Live Read-Only Demo Streamable HTTP MCP | `POST https://localbrain.iglustar.io/mcp` | `HTTP 200` (JSON-RPC 2.0) |
-| MCP Discovery Manifest | `https://localbrain.iglustar.io/.well-known/mcp.json` | `HTTP 200` (`application/json`) |
-| OpenAPI 3.1 Spec | `https://localbrain.iglustar.io/openapi.json` | `HTTP 200` (`application/json`) |
-| LLM Discovery Index | `https://localbrain.iglustar.io/llms.txt` | `HTTP 200` (`text/markdown`) |
-| Sitemap (includes `/` and `/privacy`) | `https://localbrain.iglustar.io/sitemap.xml` | `HTTP 200` (`application/xml`) |
-| Robots | `https://localbrain.iglustar.io/robots.txt` | `HTTP 200` (`text/plain`) |
+| Privacy Policy (required by Glama / Smithery / PulseMCP) | `https://localbrain.ichimlabs.com/privacy` | `HTTP 200` (`text/html`, canonical, light/dark) |
+| Live Read-Only Demo Streamable HTTP MCP | `POST https://localbrain.ichimlabs.com/mcp` | `HTTP 200` (JSON-RPC 2.0) |
+| MCP Discovery Manifest | `https://localbrain.ichimlabs.com/.well-known/mcp.json` | `HTTP 200` (`application/json`) |
+| OpenAPI 3.1 Spec | `https://localbrain.ichimlabs.com/openapi.json` | `HTTP 200` (`application/json`) |
+| LLM Discovery Index | `https://localbrain.ichimlabs.com/llms.txt` | `HTTP 200` (`text/markdown`) |
+| Sitemap (includes `/` and `/privacy`) | `https://localbrain.ichimlabs.com/sitemap.xml` | `HTTP 200` (`application/xml`) |
+| Robots | `https://localbrain.ichimlabs.com/robots.txt` | `HTTP 200` (`text/plain`) |
 | Security Policy & Private Reporting | `SECURITY.md` | Public in repo root |
 | Open-Source License | `LICENSE` + `packages/engine/LICENSE` | MIT |

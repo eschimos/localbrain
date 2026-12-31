@@ -2,7 +2,7 @@ class Localbrain < Formula
   include Language::Python::Virtualenv
 
   desc "Local-first, git-synced AI memory appliance (SQLite FTS5 + ONNX + MCP)"
-  homepage "https://localbrain.iglustar.io"
+  homepage "https://localbrain.ichimlabs.com"
   url "https://github.com/eschimos/localbrain/archive/refs/tags/v0.1.0.tar.gz"
   sha256 "REPLACE_WITH_RELEASE_TARBALL_SHA256"
   license "MIT"
