@@ -40,7 +40,7 @@ writeFileSync(
       name: "localbrain-web",
       compatibilityDate: "2026-12-01",
       workersDev: false,
-      domains: ["localbrain.iglustar.io", "localbrain.anvilwolf.com"],
+      domains: ["localbrain.ichimlabs.com", "localbrain.anvilwolf.com"],
       env: {
         ASSETS: { type: "assets" },
         DB: { type: "d1", name: "localbrain-waitlist" },

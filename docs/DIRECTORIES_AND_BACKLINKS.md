@@ -1,10 +1,10 @@
 # LocalBrain: Directory and Backlink Dossier
 
 > **Status:** Drafts only. Do **not** submit externally or open upstream PRs until launch approval is given.
-> **Canonical URL:** `https://localbrain.iglustar.io`
+> **Canonical URL:** `https://localbrain.ichimlabs.com`
 > **Repository:** `https://github.com/eschimos/localbrain` (MIT)
-> **Privacy Policy:** `https://localbrain.iglustar.io/privacy`
-> **Live read-only demo MCP:** `POST https://localbrain.iglustar.io/mcp` (discovery: `/.well-known/mcp.json`, `/openapi.json`, `/llms.txt`)
+> **Privacy Policy:** `https://localbrain.ichimlabs.com/privacy`
+> **Live read-only demo MCP:** `POST https://localbrain.ichimlabs.com/mcp` (discovery: `/.well-known/mcp.json`, `/openapi.json`, `/llms.txt`)
 
 Submission routes were checked on 24 December 2026. The mcp.so and PulseMCP submit pages blocked automated checks, so match the payloads below to the live forms by hand. Launch posts, the harness support table and the go / no-go gate are in [`LAUNCH_PACK.md`](LAUNCH_PACK.md).
 
@@ -75,14 +75,14 @@ nix profile install github:eschimos/localbrain && localbrain init ~/brain
   "name": "LocalBrain",
   "slug": "localbrain",
   "repository": "https://github.com/eschimos/localbrain",
-  "homepage": "https://localbrain.iglustar.io",
-  "privacy_url": "https://localbrain.iglustar.io/privacy",
+  "homepage": "https://localbrain.ichimlabs.com",
+  "privacy_url": "https://localbrain.ichimlabs.com/privacy",
   "license": "MIT",
   "category": "Knowledge & Memory",
   "tags": ["memory", "markdown", "git", "sqlite", "fts5", "local-first", "coding-agents"],
   "transports": ["stdio", "streamable-http"],
-  "remote_demo_endpoint": "https://localbrain.iglustar.io/mcp",
-  "mcp_manifest": "https://localbrain.iglustar.io/.well-known/mcp.json",
+  "remote_demo_endpoint": "https://localbrain.ichimlabs.com/mcp",
+  "mcp_manifest": "https://localbrain.ichimlabs.com/.well-known/mcp.json",
   "short_description": "Git-synced Markdown memory for coding agents, with local hybrid search that ranks current decisions above replaced ones.",
   "install_command": "uv tool install \"git+https://github.com/eschimos/localbrain#subdirectory=packages/engine\" && localbrain init ~/brain",
   "install_command_nix": "nix profile install github:eschimos/localbrain && localbrain init ~/brain"
@@ -112,7 +112,7 @@ Glama's published `glama.json` schema defines one field, `maintainers`. Everythi
 
 **Copy, if a description is requested:**
 
-> Shared memory for coding agents, stored as Markdown in your own git repo. Runs locally over stdio (`localbrain-mcp`) or Streamable HTTP. Search returns short pointers with a path, line and `superseded_by`, so agents read only what they need. Hybrid p50 was 23.03 ms over 1,000 synthetic notes. No telemetry. Privacy policy: `https://localbrain.iglustar.io/privacy`.
+> Shared memory for coding agents, stored as Markdown in your own git repo. Runs locally over stdio (`localbrain-mcp`) or Streamable HTTP. Search returns short pointers with a path, line and `superseded_by`, so agents read only what they need. Hybrid p50 was 23.03 ms over 1,000 synthetic notes. No telemetry. Privacy policy: `https://localbrain.ichimlabs.com/privacy`.
 
 ### 2.3 Official MCP Registry
 
@@ -127,7 +127,7 @@ PulseMCP and other directories draw on this registry, so it is worth doing early
   "title": "LocalBrain",
   "description": "Git-synced Markdown memory for coding agents, with local search that knows what was replaced.",
   "version": "0.1.0",
-  "websiteUrl": "https://localbrain.iglustar.io",
+  "websiteUrl": "https://localbrain.ichimlabs.com",
   "repository": {
     "url": "https://github.com/eschimos/localbrain",
     "source": "github",
@@ -165,11 +165,11 @@ Keep this metadata in case submissions reopen:
 {
   "displayName": "LocalBrain",
   "description": "Git-synced Markdown memory for Claude Code, Cursor, Codex, Antigravity / Gemini, Windsurf and T3 Code. Hybrid search p50: 4.30 ms at 100 notes, 12.55 ms at 500, 23.03 ms at 1,000.",
-  "homepage": "https://localbrain.iglustar.io",
-  "privacyUrl": "https://localbrain.iglustar.io/privacy",
+  "homepage": "https://localbrain.ichimlabs.com",
+  "privacyUrl": "https://localbrain.ichimlabs.com/privacy",
   "repository": "https://github.com/eschimos/localbrain",
   "license": "MIT",
-  "demoUrl": "https://localbrain.iglustar.io/mcp",
+  "demoUrl": "https://localbrain.ichimlabs.com/mcp",
   "install": "uv tool install \"git+https://github.com/eschimos/localbrain#subdirectory=packages/engine\" && localbrain init ~/brain"
 }
 ```
@@ -180,9 +180,9 @@ Keep this metadata in case submissions reopen:
 {
   "name": "LocalBrain",
   "url": "https://github.com/eschimos/localbrain",
-  "website": "https://localbrain.iglustar.io",
-  "privacy_policy": "https://localbrain.iglustar.io/privacy",
-  "mcp_endpoint_demo": "https://localbrain.iglustar.io/mcp",
+  "website": "https://localbrain.ichimlabs.com",
+  "privacy_policy": "https://localbrain.ichimlabs.com/privacy",
+  "mcp_endpoint_demo": "https://localbrain.ichimlabs.com/mcp",
   "category": "Knowledge Base & Memory",
   "license": "MIT",
   "install_command": "uv tool install \"git+https://github.com/eschimos/localbrain#subdirectory=packages/engine\" && localbrain init ~/brain",
@@ -216,8 +216,8 @@ Adds LocalBrain, an MIT-licensed MCP server that runs locally, to Knowledge & Me
 - **Install:** `uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain`, or `nix profile install github:eschimos/localbrain && localbrain init ~/brain`
 - **Platforms:** macOS and Linux, Python 3.12+
 - **Benchmark:** hybrid p50 of 4.30 ms at 100 notes, 12.55 ms at 500 and 23.03 ms at 1,000 (synthetic notes, script in the repo)
-- **Demo:** read-only endpoint at `POST https://localbrain.iglustar.io/mcp`
-- **Privacy policy:** https://localbrain.iglustar.io/privacy
+- **Demo:** read-only endpoint at `POST https://localbrain.ichimlabs.com/mcp`
+- **Privacy policy:** https://localbrain.ichimlabs.com/privacy
 - **Glama backlink:** [link to the README section that contains it]
 
 I maintain this project.
@@ -232,7 +232,7 @@ The full launch copy lives in [`LAUNCH_PACK.md`](LAUNCH_PACK.md) so there is onl
 ### 3.1 Hacker News
 
 - **Title:** `Show HN: LocalBrain – Git-synced Markdown memory for coding agents`
-- **URL:** `https://localbrain.iglustar.io`
+- **URL:** `https://localbrain.ichimlabs.com`
 - **Repository link in the first comment:** `https://github.com/eschimos/localbrain`
 - **Numbers to use:** 23.03 ms p50 and 33.09 ms p95 at 1,000 synthetic notes; 7.93 ms p50 with BM25 only
 - **First comment:** the maintainer writes it by hand, because HN does not allow generated or AI-edited text
@@ -242,8 +242,8 @@ The full launch copy lives in [`LAUNCH_PACK.md`](LAUNCH_PACK.md) so there is onl
 - **Name:** LocalBrain
 - **Tagline:** `One git-synced Markdown memory for all your coding agents`
 - **Topics:** Developer Tools, Open Source, Artificial Intelligence, GitHub
-- **Website:** `https://localbrain.iglustar.io`
-- **Privacy:** `https://localbrain.iglustar.io/privacy`
+- **Website:** `https://localbrain.ichimlabs.com`
+- **Privacy:** `https://localbrain.ichimlabs.com/privacy`
 - **Pricing:** Free, MIT
 - **Description, maker comment and shot list:** [`LAUNCH_PACK.md`, section 4](LAUNCH_PACK.md#4-product-hunt)
 
@@ -254,9 +254,9 @@ The full launch copy lives in [`LAUNCH_PACK.md`](LAUNCH_PACK.md) so there is onl
 ### 4.1 AlternativeTo
 
 - **Name:** LocalBrain
-- **URL:** `https://localbrain.iglustar.io`
+- **URL:** `https://localbrain.ichimlabs.com`
 - **Source code:** `https://github.com/eschimos/localbrain`
-- **Privacy policy:** `https://localbrain.iglustar.io/privacy`
+- **Privacy policy:** `https://localbrain.ichimlabs.com/privacy`
 - **License:** Open source (MIT)
 - **Platforms:** macOS, Linux, self-hosted
 - **Alternative to:** Mem0, Zep
@@ -272,9 +272,9 @@ The full launch copy lives in [`LAUNCH_PACK.md`](LAUNCH_PACK.md) so there is onl
 ### 4.2 SaaSHub
 
 - **Name:** LocalBrain
-- **Website:** `https://localbrain.iglustar.io`
+- **Website:** `https://localbrain.ichimlabs.com`
 - **Repository:** `https://github.com/eschimos/localbrain`
-- **Privacy policy:** `https://localbrain.iglustar.io/privacy`
+- **Privacy policy:** `https://localbrain.ichimlabs.com/privacy`
 - **Category:** AI developer tools, knowledge management
 - **Pricing:** Free, open source (MIT)
 - **Summary:**
@@ -309,7 +309,7 @@ It works with Claude Code, Cursor, Codex, Antigravity / Gemini, Windsurf and T3 
     uv tool install "git+https://github.com/eschimos/localbrain#subdirectory=packages/engine" && localbrain init ~/brain
 
 Repo: https://github.com/eschimos/localbrain
-Browser demo: https://localbrain.iglustar.io
+Browser demo: https://localbrain.ichimlabs.com
 
 Which frontmatter fields do you already use to mark a note as out of date?
 ```
@@ -418,7 +418,7 @@ With Nix, use `nix profile install github:eschimos/localbrain && localbrain init
 
 The last command previews the config for Claude Code, Cursor, Codex, Gemini CLI, Antigravity, Windsurf and T3 Code. Use a single name instead of `all` to pick one, and add `--apply` to write it.
 
-There's a [browser demo](https://localbrain.iglustar.io) with a [short privacy policy](https://localbrain.iglustar.io/privacy), and the [code is on GitHub](https://github.com/eschimos/localbrain) under the MIT licence.
+There's a [browser demo](https://localbrain.ichimlabs.com) with a [short privacy policy](https://localbrain.ichimlabs.com/privacy), and the [code is on GitHub](https://github.com/eschimos/localbrain) under the MIT licence.
 
 Which part would you have built differently?
 ````

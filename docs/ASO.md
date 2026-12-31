@@ -16,7 +16,7 @@ The keywords leave out words from the name and subtitle, which Apple already sea
 | Bundle ID | none |
 | Version | `0.1.0` |
 | Categories | Developer Tools / Productivity |
-| Website and support | https://localbrain.iglustar.io |
-| Privacy policy | https://localbrain.iglustar.io/privacy |
+| Website and support | https://localbrain.ichimlabs.com |
+| Privacy policy | https://localbrain.ichimlabs.com/privacy |
 | Privacy manifest | `companion/swift/Sources/LocalBrainKit/PrivacyInfo.xcprivacy`: nothing collected, no tracking |
 | Account deletion | No account. |

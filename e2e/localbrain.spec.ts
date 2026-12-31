@@ -243,7 +243,7 @@ test.describe("LocalBrain landing page", () => {
 
     // Verify canonical + JSON-LD SoftwareApplication ($0 MIT) + FAQPage
     const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
-    expect(canonical).toBe("https://localbrain.iglustar.io/");
+    expect(canonical).toBe("https://localbrain.ichimlabs.com/");
     const ldRaw = await page.locator('script[type="application/ld+json"]').textContent();
     expect(ldRaw).toContain('"SoftwareApplication"');
     expect(ldRaw).toContain('"FAQPage"');

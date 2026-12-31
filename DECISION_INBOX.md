@@ -9,8 +9,8 @@ Open decisions for the maintainer. Steps and drafts are in [`docs/LAUNCH_PACK.md
 - [ ] **Publish the Homebrew formula in our own tap?** It needs the release tarball's checksum, and no `brew` test run is on record.
 - [ ] **Submit to Glama?** `awesome-mcp-servers` requires that listing.
 - [ ] **Launch date:** the pack suggests Show HN on day 1, the X thread on day 2 and Product Hunt on day 11. The Show HN comment has to be written by hand.
-- [ ] **Buy a dedicated domain,** or stay on `localbrain.iglustar.io`? Availability has not been checked.
+- [ ] **Buy a dedicated domain,** or stay on `localbrain.ichimlabs.com`? Availability has not been checked.
 
 ## Done
-- [x] The site lives at `https://localbrain.iglustar.io`; `localbrain.anvilwolf.com` redirects to it.
+- [x] The site lives at `https://localbrain.ichimlabs.com`; `localbrain.anvilwolf.com` redirects to it.
 - [x] `GET /api/health` added to the website's Worker (24 December 2026).

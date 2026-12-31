@@ -4,7 +4,7 @@ export default {
     compatibilityDate: "2026-12-01",
     entrypoint: "./src/worker/index.ts",
     workersDev: false,
-    domains: ["localbrain.iglustar.io", "localbrain.anvilwolf.com"],
+    domains: ["localbrain.ichimlabs.com", "localbrain.anvilwolf.com"],
     env: {
       ASSETS: { type: "assets" },
       // The Pro waitlist. The first deploy creates the database from its name.

@@ -87,7 +87,7 @@ ALLOWED_EMAIL_DOMAINS = {
     "localbrain.dev",
 }
 # The public contact on the site's privacy and terms pages. No other address on that domain is allowed.
-ALLOWED_EMAILS = {"privacy@iglustar.io", "support@iglustar.io"}
+ALLOWED_EMAILS = {"hello@ichimlabs.com", "hello@ichimlabs.com"}
 
 
 class TestNoPrivateData(unittest.TestCase):

@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/eschimos/localbrain/security/advisories/new
     about: Privately report security issues (path confinement, secret scanning, MCP auth)
   - name: Live Interactive Demo & Docs
-    url: https://localbrain.iglustar.io
+    url: https://localbrain.ichimlabs.com
     about: Try LocalBrain hybrid search, supersession time-travel, and read-only HTTP MCP live

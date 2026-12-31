@@ -1,6 +1,6 @@
 {
   "project": "LocalBrain",
-  "canonical_url": "https://localbrain.iglustar.io",
+  "canonical_url": "https://localbrain.ichimlabs.com",
   "repo": "https://github.com/eschimos/localbrain",
   "posts_30d": [
     {
@@ -27,7 +27,7 @@
       "theme": "Try the demo",
       "hook": "You can try LocalBrain's search without installing it.",
       "body": "The site has a playground over 11 made-up engineering notes. Set the date to 1 September 2026 and the current decision disappears, because it hadn't been made yet.",
-      "cta": "https://localbrain.iglustar.io",
+      "cta": "https://localbrain.ichimlabs.com",
       "visual_cue": "Screen recording of the playground: run the search, then change the as-of date and watch ADR-002 drop out."
     },
     {
@@ -126,7 +126,7 @@
       "theme": "Time-travel search",
       "hook": "\"Why on earth did we build it this way?\"",
       "body": "Search your notes as of the day it was built:\n\nlocalbrain search \"hosted vector database\" --as-of 2026-09-01\n\nNotes that weren't valid yet are left out. You see the decision people were working from.",
-      "cta": "https://localbrain.iglustar.io",
+      "cta": "https://localbrain.ichimlabs.com",
       "visual_cue": "Same query twice in one terminal: 4 hits today, 1 hit with --as-of 2026-09-01."
     },
     {
@@ -161,8 +161,8 @@
       "channel": "X",
       "theme": "Try the MCP endpoint",
       "hook": "Want to see what an MCP server returns? Curl this one.",
-      "body": "LocalBrain has a public read-only endpoint over made-up notes. Send tools/list to:\n\nPOST https://localbrain.iglustar.io/mcp\n\nNo key and no signup. It's limited to about 60 requests a minute.",
-      "cta": "Docs: https://localbrain.iglustar.io/llms.txt",
+      "body": "LocalBrain has a public read-only endpoint over made-up notes. Send tools/list to:\n\nPOST https://localbrain.ichimlabs.com/mcp\n\nNo key and no signup. It's limited to about 60 requests a minute.",
+      "cta": "Docs: https://localbrain.ichimlabs.com/llms.txt",
       "visual_cue": "Terminal: curl with a tools/list payload, response showing search, get and graph."
     },
     {
@@ -347,8 +347,8 @@
           "voiceover": "It takes two lines in the note: when it became valid, and what replaced it. Try the date switch in the browser demo."
         }
       ],
-      "cta": "Try the date switch at localbrain.iglustar.io",
-      "caption": "Useful when old code makes no sense until you see the decision behind it. Demo: https://localbrain.iglustar.io",
+      "cta": "Try the date switch at localbrain.ichimlabs.com",
+      "caption": "Useful when old code makes no sense until you see the decision behind it. Demo: https://localbrain.ichimlabs.com",
       "hashtags": ["#softwareengineering", "#architecture", "#devtools", "#opensource"]
     },
     {
@@ -459,7 +459,7 @@
         }
       ],
       "cta": "See the search output in the browser demo",
-      "caption": "The opening is an illustration, not a measurement. Try the real search output: https://localbrain.iglustar.io",
+      "caption": "The opening is an illustration, not a measurement. Try the real search output: https://localbrain.ichimlabs.com",
       "hashtags": ["#mcp", "#claudecode", "#cursor", "#aiagents"]
     },
     {
@@ -616,7 +616,7 @@
       "scenes": [
         {
           "timecode": "00:00-00:03",
-          "visual": "Terminal with curl -X POST https://localbrain.iglustar.io/mcp.",
+          "visual": "Terminal with curl -X POST https://localbrain.ichimlabs.com/mcp.",
           "overlay_text": "MCP, with curl",
           "voiceover": "You can talk to an MCP server with curl."
         },
@@ -640,7 +640,7 @@
         }
       ],
       "cta": "Run tools/list against the demo endpoint",
-      "caption": "POST a JSON-RPC tools/list request to https://localbrain.iglustar.io/mcp. Limited to about 60 requests a minute.",
+      "caption": "POST a JSON-RPC tools/list request to https://localbrain.ichimlabs.com/mcp. Limited to about 60 requests a minute.",
       "hashtags": ["#mcp", "#api", "#aiagents", "#devtools"]
     }
   ]
